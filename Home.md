@@ -1,3 +1,4 @@
+
 Welcome to the CropImage wiki!
 
 **# Add dependency**
@@ -16,6 +17,10 @@ Welcome to the CropImage wiki!
 
 ![Screenshot_2025-01-14-14-50-10-500_com layout swiiiipe myapplication](https://github.com/user-attachments/assets/24e5a0b1-9a85-4b56-9721-ae7739e75d14)
 # 
+
+**# Rotate**
+
+![Screenshot_2025-01-22-21-29-59-212_com layout swiiiipe myapplication](https://github.com/user-attachments/assets/e46c8d75-1f3c-4dc9-acdf-7157907d9837)
 
 
 
