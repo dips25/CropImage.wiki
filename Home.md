@@ -2,7 +2,7 @@ Welcome to the CropImage wiki!
 
 **# Add dependency**
 
-`implementation 'com.github.dips25:CropImage:1.1'`
+`implementation 'com.github.dips25:CropImage:94f79b8ca2'`
 
 **# Start ImagePicker**
 
